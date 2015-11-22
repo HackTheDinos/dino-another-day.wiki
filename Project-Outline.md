@@ -1,7 +1,17 @@
 
 ### The Data
 
+All data is taken from [The PaleoBiology Database](https://paleobiodb.org/#/).
 
+[This listing contains](https://docs.google.com/spreadsheets/d/1W6PcwoVrNzrrpLN2OESVnD8dbAFxIDg5xjrhO_9ZR0M/edit?usp=sharing) all the fields/codes for accessing data related to these topics:
+* Lists of fossil collections API
+* Geographic clusters of fossil collections API
+* Lists of geological strata API
+* Geographic clusters of fossil collections API
+* Stratigraphy of fossil occurrences API
+* Fossil diversity over time (full computation) API Calls
+* Taxonomy of fossil occurrences API
+* Client configuration API
 
 ### The Issue
 How do paleontologists know where to dig? Three criteria define the choice of location for exploration:
@@ -37,5 +47,3 @@ Currently, the app pulls data from the PaleoBioDB and displays the number of fos
 * geological formations
 * strata information
 * historical climate/environmental data
-
-
