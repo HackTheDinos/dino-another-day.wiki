@@ -1,4 +1,3 @@
-## NextDig by Team Dino Another Day
 
 ### The Data
 
