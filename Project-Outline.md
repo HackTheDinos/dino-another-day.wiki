@@ -11,9 +11,11 @@ How do paleontologists know where to dig? Three criteria define the choice of lo
 
 It also should not have been explored too much.
 
+**The question is:**
 
-
-
+>What additional data could be pulled in 
+>to support paleontologists in justifying 
+>the worthiness of exploratory digs in different locations? 
 
 ### NextDig
 
