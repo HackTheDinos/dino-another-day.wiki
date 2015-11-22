@@ -33,9 +33,9 @@ It also should not have been explored too much.
 
 Currently, the app pulls data from the PaleoBioDB and displays the number of fossils found within 5 degrees on the globe for any two locations in a bar graph. Future work could expand upon the representation of the data and pull in additional data from other collections on related issues:
 
-** historical and recent weather history
-** geological formations
-** strata information
-** historical climate/environmental data
+* historical and recent weather history
+* geological formations
+* strata information
+* historical climate/environmental data
 
 
